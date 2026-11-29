@@ -1,39 +1,56 @@
 {
- "generated_at": 1795910070.513559,
- "generated_iso": "2026-11-28T23:54:30Z",
- "run_seconds": 159.8,
+ "generated_at": 1795910661.7076092,
+ "generated_iso": "2026-11-29T00:04:21Z",
+ "run_seconds": 167.4,
  "rules_version": "1.0.0",
  "sources": {
   "launches": "pump.fun public API, read only",
   "holders": "rpc node"
  },
  "seen": {
-  "launches_pulled": 1050,
-  "distinct_tickers": 482,
-  "waves_found": 154,
-  "waves_on_cooldown": 2,
-  "window_minutes": 36.016666666666666
+  "launches_pulled": 1049,
+  "distinct_tickers": 478,
+  "waves_found": 161,
+  "waves_on_cooldown": 1,
+  "window_minutes": 35.166666666666664
  },
  "session": {
-  "candidates": 0,
-  "cleared": 0,
-  "denied": 0,
-  "refusal_rate": 0.0
- },
- "last_ruling": {
-  "at": 1795906554.539558,
   "candidates": 1,
   "cleared": 0,
   "denied": 1,
   "refusal_rate": 1.0
  },
- "verdicts": [],
+ "last_ruling": {
+  "at": 1795910661.707653,
+  "candidates": 1,
+  "cleared": 0,
+  "denied": 1,
+  "refusal_rate": 1.0
+ },
+ "verdicts": [
+  {
+   "verdict": "DENY",
+   "ticker": "CAP",
+   "mint": "B4Jbtzs8pnqY4yZRTB8SLmXXg3y9wpbhyStoiv64fNqJ",
+   "rule": "R2",
+   "agent": "MIDWIFE",
+   "code": "wave too thin",
+   "reason": "4 copies of $CAP - a wave starts at 8",
+   "at": 1795910558.517035,
+   "cap_usd": 7030.831711928257,
+   "holders": 20,
+   "holders_exact": false,
+   "top10_share": 0.7700045461580324,
+   "silence_days": 0.4977721874995364,
+   "clones": 4
+  }
+ ],
  "ledger": {
-  "refusals_recorded": 7006,
+  "refusals_recorded": 7007,
   "first_at": 1787816075.96651,
-  "last_at": 1795906548.95239,
+  "last_at": 1795910558.517035,
   "by_code": {
-   "wave too thin": 5231,
+   "wave too thin": 5232,
    "too young to be dead": 730,
    "no counterparty": 583,
    "below the floor": 135,
