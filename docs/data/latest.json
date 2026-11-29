@@ -1,7 +1,7 @@
 {
- "generated_at": 1795950306.6627252,
- "generated_iso": "2026-11-29T11:05:06Z",
- "run_seconds": 165.9,
+ "generated_at": 1795950898.292762,
+ "generated_iso": "2026-11-29T11:14:58Z",
+ "run_seconds": 168.0,
  "rules_version": "1.0.0",
  "sources": {
   "launches": "pump.fun public API, read only",
@@ -9,10 +9,10 @@
  },
  "seen": {
   "launches_pulled": 1049,
-  "distinct_tickers": 438,
-  "waves_found": 160,
+  "distinct_tickers": 411,
+  "waves_found": 154,
   "waves_on_cooldown": 1,
-  "window_minutes": 51.31666666666667
+  "window_minutes": 47.93333333333333
  },
  "session": {
   "candidates": 0,
